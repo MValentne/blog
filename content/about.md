@@ -2,6 +2,10 @@
 title = 'Sobre mí'
 +++
 
+![Avatar](https://res.cloudinary.com/wkkux2xw/image/upload/c_fill,g_face,h_480,w_480/e_sharpen:70/r_max/f_auto/q_auto/pfp.jpg)
+
+---
+
 Soy Valentino Mendé. Estudio informática en la UNaM, FCEQyN en el módulo de la ciudad de Apóstoles, Misiones. Uso este blog para guardar apuntes de la universidad, notas personales y documentar cosas que me parezcan relevantes.
 
 ## Estudio
