@@ -5,10 +5,10 @@ title = 'Sobre mí'
 Soy Valentino Mendé. Estudio informática en la UNaM, FCEQyN en el módulo de la ciudad de Apóstoles, Misiones. Uso este blog para guardar apuntes de la universidad, notas personales y documentar cosas que me parezcan relevantes.
 
 ## Estudio
-- Auxiliar informático.
-- Programador (en curso).
+- Auxiliar en Informática.
+- Analista Programador (en curso).
 - Analista en Sistemas de Computación. (en curso)
-- Licenciatura en Sistemas de Información (en curso).
+- Licenciado en Sistemas de Información (en curso).
 
 ## Contacto
 Puedes escribirme preferentemente por mi correo.
