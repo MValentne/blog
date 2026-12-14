@@ -10,9 +10,9 @@ Soy Valentino Mendé. Estudio informática en la UNaM, FCEQyN en el módulo de l
 
 ## Estudio
 - Auxiliar en Informática.
-- Analista Programador (en curso).
+- Analista Programador. (en curso)
 - Analista en Sistemas de Computación. (en curso)
-- Licenciado en Sistemas de Información (en curso).
+- Licenciado en Sistemas de Información. (en curso)
 
 ## Contacto
 Puedes escribirme preferentemente por mi correo.
