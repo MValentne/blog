@@ -2,7 +2,9 @@
 title = 'Sobre mí'
 +++
 
-![Avatar](https://res.cloudinary.com/wkkux2xw/image/upload/c_fill,g_face,h_480,w_480/e_sharpen:70/r_max/f_auto/q_auto/pfp.jpg)
+<p align="center">
+  <img src="https://res.cloudinary.com/wkkux2xw/image/upload/c_fill,g_face,h_480,w_480/e_sharpen:70/r_max/f_auto/q_auto/pfp.jpg" alt="Avatar" width="240" style="max-width: 100%; height: auto;" />
+</p>
 
 ---
 
