@@ -2,17 +2,19 @@
 title = 'Sobre mí'
 +++
 
-Soy Valentino Mendé. Estudio sistemas en Buenos Aires y uso este blog para guardar apuntes de la universidad y escribir sobre cosas mías.
+Soy Valentino Mendé. Estudio informática en la UNaM, FCEQyN en el módulo de la ciudad de Apóstoles, Misiones. Uso este blog para guardar apuntes de la universidad, notas personales y documentar cosas que me parezcan relevantes.
 
 ## Estudio
-
-- Analista en Sistemas de Computación.
+- Auxiliar informático.
+- Programador (en curso).
+- Analista en Sistemas de Computación. (en curso)
 - Licenciatura en Sistemas de Información (en curso).
 
 ## Contacto
+Puedes escribirme preferentemente por mi correo.
 
 - GitHub: [MValentne](https://github.com/MValentne)
-- Email: *[completar]*
+- Email: *valentinomende@gmail.com*
 
 ## En este blog
 

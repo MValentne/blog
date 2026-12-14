@@ -16,6 +16,8 @@ Utilizo este espacio para tratar con la preparación para mi segundo parcial te�
 5. Sistemas de Archivos
 6. Seguridad y Protección 
 
+Dejo los últimos temas un poco a medias por cuestiones de tiempo, pero los cuestionarios siguen siendo de valor como preguntas guía sobre los temas.
+
 ---
 ## Entradas:
 
